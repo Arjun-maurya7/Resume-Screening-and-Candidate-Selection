@@ -17,6 +17,17 @@ from typing import Any
 import gradio as gr
 import pandas as pd
 
+try:
+    import spaces  # type: ignore[import-not-found]
+except ImportError:
+    spaces = None
+
+if spaces is not None:
+    @spaces.GPU
+    def _hf_zerogpu_noop() -> None:
+        """Satisfy Hugging Face ZeroGPU startup validation without using global CUDA."""
+        return None
+
 _PROJECT_ROOT = Path(__file__).resolve().parent
 if str(_PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(_PROJECT_ROOT))
