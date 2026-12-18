@@ -1,0 +1,24 @@
+Full-Stack Software Engineer
+
+Role Overview:
+We are hiring a Full-Stack Software Engineer to design, build, and scale modern customer-facing web applications and reliable backend APIs.
+
+Must-Have Requirements:
+- 2+ years of hands-on full-stack software engineering experience.
+- Strong frontend proficiency with React, TypeScript, JavaScript, and modern HTML/CSS.
+- Backend API development experience using Node.js (Express/NestJS) or Python (FastAPI/Django).
+- Solid SQL and relational database experience with PostgreSQL or MySQL, plus REST API design.
+
+Nice-to-Have Skills:
+- Next.js, Tailwind CSS, or GraphQL.
+- Docker containerization and CI/CD pipelines (GitHub Actions).
+- Cloud deployment experience on AWS (EC2, ECS, S3, RDS) or GCP.
+- Automated testing with Jest, Playwright, or Pytest.
+
+Education & Qualifications:
+- Bachelor's degree (B.S./B.Tech) in Computer Science, Software Engineering, Information Technology, or equivalent practical engineering experience.
+
+Evaluation Criteria:
+- End-to-end ownership of production frontend + backend features.
+- Clean REST API design, authentication/authorization, and database schema modeling.
+- Code quality, automated testing, and cloud deployment readiness.

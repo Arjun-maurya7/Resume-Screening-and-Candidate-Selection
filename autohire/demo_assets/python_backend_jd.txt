@@ -1,0 +1,22 @@
+Python Backend Developer
+
+Role Overview:
+We are hiring a Python Backend Developer to design, build, and maintain reliable APIs and data-backed services for our internal platform.
+
+Must-Have Requirements:
+- 2+ years of hands-on software engineering experience building backend services in Python.
+- Strong proficiency with FastAPI and designing REST APIs.
+- Solid SQL skills and relational schema design experience.
+
+Nice-to-Have Skills:
+- Containerization with Docker.
+- Production experience with PostgreSQL.
+- Cloud deployment on AWS.
+
+Education & Qualifications:
+- Bachelor's degree (B.S.) in Computer Science, Software Engineering, or an equivalent technical field.
+
+Evaluation Criteria:
+- Production REST API architecture and clean error handling.
+- Relational database query optimization and schema design.
+- End-to-end backend project ownership and automated testing.
