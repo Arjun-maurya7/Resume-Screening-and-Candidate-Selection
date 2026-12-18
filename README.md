@@ -3,8 +3,9 @@ title: TalentLens AI
 emoji: 🎯
 colorFrom: slate
 colorTo: teal
-sdk: docker
-app_port: 7860
+sdk: gradio
+sdk_version: 6.9.0
+app_file: hf_app.py
 pinned: false
 ---
 
